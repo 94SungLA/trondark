@@ -1,0 +1,19 @@
+{
+    "manifest_version": 3,
+    "name": "TronClass Dark Mode",
+    "version": "0.1",
+    "description": "Custom dark mode for TronClass.",
+    "content_scripts": [
+        {
+            "matches": [
+                "https://tronclass.ntou.edu.tw/*"
+            ],
+            "css": [
+                "dark.css"
+            ],
+            "js": [
+                "content.js"
+            ]
+        }
+    ]
+}
